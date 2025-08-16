@@ -1,0 +1,8 @@
+# file: .streamlit/config.toml
+[server]
+maxUploadSize = 2000
+enableCORS = true
+headless = true
+
+[browser]
+gatherUsageStats = false

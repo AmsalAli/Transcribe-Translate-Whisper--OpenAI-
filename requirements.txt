@@ -1,0 +1,11 @@
+# file: requirements.txt
+streamlit>=1.36
+openai-whisper>=20231117
+# torch: choose CPU wheel by default; GPU hosts can override image to install CUDA wheels
+# For Dockerfile we install torch separately from PyTorch's index for CPU wheels
+gTTS>=2.5
+
+# Whisper deps (installed transitively, listed here for clarity on some hosts)
+numpy
+ffmpeg-python
+tqdm
